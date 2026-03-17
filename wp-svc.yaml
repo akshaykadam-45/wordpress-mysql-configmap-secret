@@ -1,0 +1,30 @@
+apiVersion: v1
+kind: Service
+metadata:
+  creationTimestamp: "2026-03-17T10:17:27Z"
+  labels:
+    app: mydep2
+  name: mydep2
+  namespace: default
+  resourceVersion: "6405"
+  uid: c90b0f74-3432-454b-aff8-382a532315c5
+spec:
+  clusterIP: 10.103.154.92
+  clusterIPs:
+  - 10.103.154.92
+  externalTrafficPolicy: Cluster
+  internalTrafficPolicy: Cluster
+  ipFamilies:
+  - IPv4
+  ipFamilyPolicy: SingleStack
+  ports:
+  - nodePort: 32470
+    port: 80
+    protocol: TCP
+    targetPort: 80
+  selector:
+    app: mydep2
+  sessionAffinity: None
+  type: NodePort
+status:
+  loadBalancer: {}

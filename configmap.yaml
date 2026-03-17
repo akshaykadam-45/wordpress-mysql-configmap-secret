@@ -1,0 +1,12 @@
+apiVersion: v1
+data:
+  database: test
+  host: mysql-service
+  username: test
+kind: ConfigMap
+metadata:
+  creationTimestamp: "2026-03-17T09:48:04Z"
+  name: mymap
+  namespace: default
+  resourceVersion: "5922"
+  uid: e1ea5cd7-d7ad-4ccb-98be-e84b7e02009b

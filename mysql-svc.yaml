@@ -1,0 +1,28 @@
+apiVersion: v1
+kind: Service
+metadata:
+  creationTimestamp: "2026-03-17T10:15:09Z"
+  labels:
+    app: mydep1
+  name: mysql-service
+  namespace: default
+  resourceVersion: "6187"
+  uid: 42d11430-05e3-44a0-b972-e0d3ca86e908
+spec:
+  clusterIP: 10.97.85.228
+  clusterIPs:
+  - 10.97.85.228
+  internalTrafficPolicy: Cluster
+  ipFamilies:
+  - IPv4
+  ipFamilyPolicy: SingleStack
+  ports:
+  - port: 3306
+    protocol: TCP
+    targetPort: 3306
+  selector:
+    app: mydep1
+  sessionAffinity: None
+  type: ClusterIP
+status:
+  loadBalancer: {}
